@@ -4,7 +4,7 @@ This module creates EC2 Instance
 
 ### Inputs
 
-* ami_id - (optional) Defaults to '''ami-09c813fb71547fc4f'''
+* ami_id - (optional) Defaults to '''ami-0220d79f3f480ecf5'''
 * instance_type - (Required) User must supply instance type either t3.micro, t3.small. t3.medium
 * sg_ids - (Required) user must supply a list of security group Ids
 * tags - (optional) user can supply the tags attach to EC2 instance
